@@ -1,0 +1,8 @@
+#!/bin/bash
+
+set -e
+
+javac -d bin -sourcepath src src/main/Main.java
+
+java -cp bin main.Main
+
